@@ -81,16 +81,26 @@ This project implements a **Personal Protective Equipment (PPE) Detection System
 ---
 
 ## 🤝 Contributing
-Contributions are welcome! Feel free to submit a pull request or report an issue.
+Contributions are welcome! If you would like to improve this project, please feel free to fork the repository, make your changes, and submit a pull request. 
 
+### 👥 Project Contributors
+* **Anil Kumar Kedarsetty** — *Core Developer / Project Maintainer*([@AnilKumarK26](https://github.com/AnilKumarK26))
+* **Gowthami Kota** — *Core Developer / Contributor* ([@gowthamikota](https://github.com/gowthamikota))
+* **Sai Joshitha Palavalasa** — *Core Developer / Contributor* ([@JOSHITHA6](https://github.com/JOSHITHA6))
 ---
 
-
 ## ❤️ Acknowledgements
-Special thanks to all open-source contributors and the deep learning community for resources and inspiration.
+Special thanks to the open-source and deep learning communities for providing the essential resources, frameworks, and inspiration that made this project possible.
 
 ---
 
 ## 📧 Contact
-For questions or support, reach out at anilkumarkedarsetty.com.
+For questions, support, or collaboration opportunities, feel free to reach out:
+* **Mail:** [anilkumarkedarsetty@gmail.com]
+* **GitHub Profiles:** 
+  * [@AnilKumarK26](https://github.com/AnilKumarK26)
+  * [@gowthamikota](https://github.com/gowthamikota)
+  * [@JOSHITHA6](https://github.com/JOSHITHA6)
+
+
 
